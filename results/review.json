@@ -1,0 +1,43 @@
+{
+  "support": [
+    {
+      "id": "D",
+      "text": "Mean D falls in 9 of 9 adjacent comparisons (0.004203 to -0.002231)."
+    },
+    {
+      "id": "C",
+      "text": "Mean citations increase from 22.03 to 30.23 across endpoints. Increases occur in 8 of 9 steps."
+    },
+    {
+      "id": "band",
+      "text": "The solo minus ten percentile gap for group mean D goes from 5.81 to 76.71 points across citation bands."
+    },
+    {
+      "id": "age",
+      "text": "Reference age peaks at 3 authors and averages 8.85 and 7.90 years at the endpoints."
+    },
+    {
+      "id": "popularity",
+      "text": "Median reference popularity is 47.0 for solo papers and 68.0 for teams of ten."
+    }
+  ],
+  "qualify": [
+    {
+      "id": "scope",
+      "text": "W excludes uncited papers and cannot identify individual authors or publication years. The SciSciNet comparison uses a different population."
+    },
+    {
+      "id": "year",
+      "text": "In SciSciNet the solo group has higher mean D in 56 of 61 years and lower mean citations in 53 of 61."
+    }
+  ],
+  "caveats": [
+    "These are paper-level associations, not causal effects.",
+    "The intervals are conditional on the observed population and do not account for dependence among papers sharing authors.",
+    "The released matrix excludes uncited papers.",
+    "The matrix does not identify individual authors or publication years.",
+    "The local reconstruction uses the full empirical rank reference plus a fixed 10,000-record sensitivity sample; the original code used an unseeded random 10,000-record reference.",
+    "Keep the SciSciNet sensitivity analysis separate from this local reconstruction because it uses a different population."
+  ],
+  "next_test": "Run a seeded, author-cluster-robust replication that stratifies papers by observed team size and citation band, then re-estimate mean disruption, citation impact, reference age, and reference popularity using the full sample and a separate uncited-paper-inclusive dataset if available."
+}

@@ -1,0 +1,177 @@
+{
+  "W": {
+    "total": 24174022,
+    "included": 23573988,
+    "cutoff_d": 0.02702702702702703,
+    "cutoff_c": 84.0,
+    "zero_size": 75,
+    "larger": 599959,
+    "seed": 20261223
+  },
+  "teams_in_order_1_to_10": [
+    {
+      "team_size": 1,
+      "n": 3171060,
+      "mean_d": 0.0042032,
+      "d_pct": 86.5370272,
+      "mean_c": 22.0273533,
+      "age_mean": 8.8538638,
+      "pop_median": 47.0,
+      "high_d": 0.0873941,
+      "high_c": 0.0455639
+    },
+    {
+      "team_size": 2,
+      "n": 5526830,
+      "mean_d": 0.001441,
+      "d_pct": 81.3999466,
+      "mean_c": 23.8875505,
+      "age_mean": 9.0759309,
+      "pop_median": 50.0,
+      "high_d": 0.0649814,
+      "high_c": 0.0501211
+    },
+    {
+      "team_size": 3,
+      "n": 4817086,
+      "mean_d": 0.00048,
+      "d_pct": 77.3806403,
+      "mean_c": 22.5561084,
+      "age_mean": 9.103939,
+      "pop_median": 50.5,
+      "high_d": 0.0530862,
+      "high_c": 0.0457181
+    },
+    {
+      "team_size": 4,
+      "n": 3556098,
+      "mean_d": -0.0003133,
+      "d_pct": 58.7939649,
+      "mean_c": 22.6598969,
+      "age_mean": 8.9813653,
+      "pop_median": 52.0,
+      "high_d": 0.0414842,
+      "high_c": 0.0463525
+    },
+    {
+      "team_size": 5,
+      "n": 2435049,
+      "mean_d": -0.0010025,
+      "d_pct": 47.9315523,
+      "mean_c": 23.1264829,
+      "age_mean": 8.8088683,
+      "pop_median": 55.0,
+      "high_d": 0.0315866,
+      "high_c": 0.0485949
+    },
+    {
+      "team_size": 6,
+      "n": 1664329,
+      "mean_d": -0.0014908,
+      "d_pct": 42.7370588,
+      "mean_c": 24.0349805,
+      "age_mean": 8.6005722,
+      "pop_median": 57.0,
+      "high_d": 0.0246838,
+      "high_c": 0.052021
+    },
+    {
+      "team_size": 7,
+      "n": 1037777,
+      "mean_d": -0.0017747,
+      "d_pct": 40.2505135,
+      "mean_c": 25.4860293,
+      "age_mean": 8.3982758,
+      "pop_median": 60.5,
+      "high_d": 0.0197605,
+      "high_c": 0.0568639
+    },
+    {
+      "team_size": 8,
+      "n": 667156,
+      "mean_d": -0.0019288,
+      "d_pct": 39.0256863,
+      "mean_c": 27.0067436,
+      "age_mean": 8.2213948,
+      "pop_median": 63.0,
+      "high_d": 0.0168326,
+      "high_c": 0.0626915
+    },
+    {
+      "team_size": 9,
+      "n": 417604,
+      "mean_d": -0.0021181,
+      "d_pct": 37.6250464,
+      "mean_c": 28.6559109,
+      "age_mean": 8.0477295,
+      "pop_median": 66.0,
+      "high_d": 0.014916,
+      "high_c": 0.0687996
+    },
+    {
+      "team_size": 10,
+      "n": 280999,
+      "mean_d": -0.0022309,
+      "d_pct": 36.8349752,
+      "mean_c": 30.2311361,
+      "age_mean": 7.8978122,
+      "pop_median": 68.0,
+      "high_d": 0.0139075,
+      "high_c": 0.0736586
+    }
+  ],
+  "largest_absolute_rank_shift_using_10k": 1.180053396162208,
+  "d_pct_gaps_solo_minus_ten_by_band": [
+    5.808164648811854,
+    26.43252330952624,
+    47.68601600511491,
+    60.5487824905595,
+    68.59342231094189,
+    76.7103091078514
+  ],
+  "independent_check": "The two model-written queries agree with the NumPy reference to numerical tolerance.",
+  "alternate_scope": "Separate SciSciNet v2 non-retracted articles, positive citations and references, finite D in [-1,1], teams 1..10. Pooled by team size. Differences are solo minus ten authors, weighting each publication year equally.",
+  "sciscinet": {
+    "n": 33839943,
+    "first": 1954,
+    "last": 2014,
+    "pooled_d": [
+      0.018762354450703053,
+      0.009406409065785234,
+      0.007193349194314459,
+      0.005677734515513091,
+      0.004038398930698482,
+      0.0027458636744789097,
+      0.001613972460946331,
+      0.0011651765213515888,
+      0.0006254498932164896,
+      0.00045384493167079955
+    ],
+    "pooled_c": [
+      29.27589425360662,
+      36.83490534316284,
+      36.71787797474363,
+      38.406727002042366,
+      41.429876539510744,
+      45.08447086716,
+      49.96960885604178,
+      54.78987267213537,
+      60.10753138733805,
+      65.8833596802918
+    ],
+    "d": {
+      "n_years": 61,
+      "equal_year_gap": 0.010682984072441531,
+      "years_positive": 56,
+      "years_negative": 5,
+      "years_zero": 0
+    },
+    "c": {
+      "n_years": 61,
+      "equal_year_gap": -30.778512467484823,
+      "years_positive": 8,
+      "years_negative": 53,
+      "years_zero": 0
+    }
+  }
+}

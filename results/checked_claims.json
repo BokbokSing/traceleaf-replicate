@@ -1,0 +1,10 @@
+{
+  "D": "Mean D falls in 9 of 9 adjacent comparisons (0.004203 to -0.002231).",
+  "C": "Mean citations increase from 22.03 to 30.23 across endpoints. Increases occur in 8 of 9 steps.",
+  "C_exception": "At two and three authors, mean citations are 23.89 and 22.56.",
+  "band": "The solo minus ten percentile gap for group mean D goes from 5.81 to 76.71 points across citation bands.",
+  "age": "Reference age peaks at 3 authors and averages 8.85 and 7.90 years at the endpoints.",
+  "popularity": "Median reference popularity is 47.0 for solo papers and 68.0 for teams of ten.",
+  "year": "In SciSciNet the solo group has higher mean D in 56 of 61 years and lower mean citations in 53 of 61.",
+  "scope": "W excludes uncited papers and cannot identify individual authors or publication years. The SciSciNet comparison uses a different population."
+}

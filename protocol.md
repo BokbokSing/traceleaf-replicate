@@ -1,0 +1,9 @@
+# Analysis targets for this local reconstruction
+
+Question: How does the number of authors relate to disruption, attention, and the literature a paper cites?
+
+Wu, Wang and Evans (2019), Nature 566, 378–382, DOI 10.1038/s41586-019-0941-9. Follow the article panels of Figures 2a, 2d, 3a and 4a. The directions to investigate are higher disruption in smaller teams, higher impact in larger teams, a stronger disruption contrast among highly cited papers, and greater use of older and less popular references by smaller teams. Test each direction. Never require a particular sign for a test to pass.
+
+Evidence: the authors' SmallTeam_CodeForMainFigures.ipynb from https://lingfeiwu.github.io/smallTeams/ . Cells numbered from zero. Cell 2 loads an article matrix W. Cells 7–12 group by observed team sizes 1–10. Use mean citations and mean disruption. Transform the mean disruption, not individual papers, into a rank against W. Cells 14–15 use inclusive 95th-percentile thresholds over all W. Cells 17–20 split positive citation counts using the published integer boundaries 1, 10, 24, 53, 84. Cells 22–23 aggregate reference age by mean and reference popularity by median. Input data are already measured at paper level. Disruption D is an index of whether later work cites a focal paper alone or alongside its predecessors. Higher D indicates more displacement by this citation measure. Neither research quality nor individual intent is directly observed.
+
+The local analysis uses the full empirical rank reference, plus a fixed 10,000-record sensitivity sample. The original code uses an unseeded random 10,000-record reference. Intervals here are paper-level, conditional on the observed population. They do not account for dependency among shared authors. Do not infer causation. The released matrix does not identify authors, patent teams, software projects, fields or publication years. Distinguish a separate SciSciNet sensitivity analysis when available.

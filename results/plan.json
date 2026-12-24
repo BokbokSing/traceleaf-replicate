@@ -1,0 +1,27 @@
+{
+  "question": "How does the number of authors relate to disruption, attention, and the literature a paper cites in the Wu, Wang and Evans (2019) reconstruction using the local papers view?",
+  "hypotheses": [
+    "Smaller teams have higher disruption (higher D) than larger teams.",
+    "Larger teams have higher attention, operationalized as mean citations.",
+    "Among highly cited papers, the disruption gap across team sizes is stronger than in the full sample.",
+    "Smaller teams cite older literature on average and cite less popular references on average than larger teams."
+  ],
+  "method": "Use only the DuckDB view papers with one row per paper. Reproduce the article-panel logic with observed team sizes 1–10. For disruption and citations, compute group means by team_size and compare across team-size groups; follow the code’s panel logic by using mean citations and mean disruption, with disruption transformed only at the group level into a rank against the full empirical reference W when needed for the article-style display. For the highly cited subset, apply inclusive 95th-percentile thresholds over all W/citation values as in the notebook, then re-estimate team-size patterns within that subset. For citation-count stratification, split positive citation counts using the published integer boundaries 1, 10, 24, 53, 84 and compare the team-size pattern within those bins. For literature age and popularity, aggregate at the paper level by team_size using mean age and median popularity, respectively. Primary inference is descriptive and paper-level: compare means/medians across observed team sizes and assess monotonic direction, without assuming a required sign. Report uncertainty with paper-level intervals conditional on the observed population; do not model author-level dependence, and do not infer causation.",
+  "checks": [
+    "Verify team_size groups 1 through 10 are present and compute counts per group before summarizing means.",
+    "Compute mean disruption by team_size and compare whether disruption is higher for smaller teams versus larger teams.",
+    "Compute mean citations by team_size and compare whether attention rises with team size.",
+    "Restrict to papers at or above the inclusive 95th-percentile citation threshold and re-evaluate the disruption-by-team-size contrast.",
+    "Bin positive citation counts using boundaries 1, 10, 24, 53, 84 and check whether the disruption contrast differs across citation strata.",
+    "Compute mean reference age by team_size and test whether smaller teams have older references on average.",
+    "Compute median reference popularity by team_size and test whether smaller teams draw from less popular references on average.",
+    "Optionally summarize disruption using the rank transform against W at the team-size-mean level to match the article-panel display, while keeping the underlying paper-level summaries unchanged."
+  ],
+  "limitations": [
+    "This is observational and paper-level only; it does not identify authors, fields, patents, software projects, or publication years.",
+    "Intervals are conditional on the observed population and do not account for dependence among papers that share authors or other latent structure.",
+    "The local reconstruction uses the full empirical rank reference plus a fixed 10,000-record sensitivity sample; the original notebook used an unseeded random 10,000-record reference, so exact replication may differ slightly.",
+    "Disruption D is a citation-based displacement index, not a direct measure of quality or author intent.",
+    "A possible discrepancy that would narrow the claim is if the disruption pattern is not monotone across team sizes after the 95th-percentile restriction or within the cited-count strata, even if the full-sample direction appears to match."
+  ]
+}
